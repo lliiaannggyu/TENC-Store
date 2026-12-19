@@ -108,3 +108,7 @@ KEY_PASSWORD=你的签名密码
 - 未登录 GitHub 时 API 速率限制为 **60 次/小时**；在设置中填入 Token 可提升。
 - 手表输入体验较弱，复杂搜索建议先在手机端构思好关键词。
 - 仓库详情仅展示 Release 与 APK 产物，不做源码浏览。
+
+## 许可
+
+本项目以 [GNU Affero General Public License v3.0](LICENSE)（AGPL-3.0）发布，详见 [LICENSE](LICENSE)。
